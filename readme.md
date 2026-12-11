@@ -5,7 +5,7 @@ Instaladores oficiais do **Liber**, software local-first de prontuários odontol
 ## Como instalar
 Abra a [versão mais recente](../../releases/latest) e baixe o arquivo do seu sistema:
 
-- **Windows:** `Liber_x.y.z_x64-setup.exe` (instalador, recomendado) ou `Liber-portatil.exe` (sem instalação)
+- **Windows:** `Liber_x.y.z_x64-setup.exe`
 - **macOS:** `Liber_x.y.z_universal.dmg`
 
 ## Atualizações
